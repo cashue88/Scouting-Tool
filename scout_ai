@@ -1,0 +1,38 @@
+scout_ai/
+  README.md
+  requirements.txt
+  config.yaml
+
+  main.py
+
+  ingest/
+    __init__.py
+    video_ingest.py
+    play_segments.py
+
+  field/
+    __init__.py
+    field_calibration.py
+
+  detect/
+    __init__.py
+    player_detector.py
+
+  track/
+    __init__.py
+    tracker.py
+
+  features/
+    __init__.py
+    feature_extractor.py
+
+  eq/
+    __init__.py
+    eq_scorer.py
+
+  export/
+    __init__.py
+    export_csv.py
+
+  tests/
+    test_pipeline.py
